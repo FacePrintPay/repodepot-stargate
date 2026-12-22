@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/repodepot-stargate",
+  "stack": [
+    ".md(13)",
+    ".json(12)",
+    ".html(10)",
+    ".sh(7)"
+  ],
+  "what_it_does": "Static Sovereign Interface",
+  "file_count": 57,
+  "gh_pages_url": "https://faceprintpay.github.io/repodepot-stargate/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/00_MANIFEST.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/02_sovereign_gtp_system_fix_setup.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/03_sovereign_gtp_troubleshooting_guide.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/04_fixed_sovereign_monetization_build.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/06_quick_fix_for_current_errors.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/09_quick_command_shortcuts.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/RepoDepot-Stargate/artifacts/chat_20251211_230247/10_yesquid_webhook_complete_setup_guide.md"
+  ],
+  "synced_at": "2026-12-21T21:25:20.554068"
+}
